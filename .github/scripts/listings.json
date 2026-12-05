@@ -1,121 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "City of Oklahoma City",
-        "id": "85f0f4ab-23a0-4a48-b194-ff302d56fe4e",
-        "title": "Systems Analyst 1",
-        "active": false,
-        "date_updated": 1775716770,
-        "date_posted": 1775714798,
-        "url": "https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/3713",
-        "locations": [
-            "Oklahoma City, OK"
-        ],
-        "company_url": "https://simplify.jobs/c/City-Of-Oklahoma-City",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Circle",
-        "id": "31cceb17-5b07-44bc-855b-15dd3e489577",
-        "title": "Forward Deployed Engineer",
-        "active": false,
-        "date_updated": 1775716393,
-        "date_posted": 1775714868,
-        "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Forward-Deployed-Engineer_JR100940",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Circle",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vermeer",
-        "id": "0be61fcb-a33d-4688-b480-0d0720b87f8c",
-        "title": "Engineer 1 - Research and Development",
-        "active": false,
-        "date_updated": 1775716850,
-        "date_posted": 1775714667,
-        "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Ames-Iowa-USA/Engineer-I---Research-and-Development_REQ-21147-1",
-        "locations": [
-            "Ames, IA"
-        ],
-        "company_url": "https://simplify.jobs/c/Vermeer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "f7c6a053-3631-49b4-8896-bd0251d129cc",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775716393,
-        "date_posted": 1775714799,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056582",
-        "locations": [
-            "Dorchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Momentus Space",
-        "id": "2124b982-896f-40e1-9615-9fa583612302",
-        "title": "Electrical Technician",
-        "active": false,
-        "date_updated": 1775716772,
-        "date_posted": 1775714857,
-        "url": "https://job-boards.greenhouse.io/momentus/jobs/5877266004",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Momentus",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's",
-            "Certificate"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "ac4fcabd-1425-4ccf-a254-aeb025b53a19",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775728989,
-        "date_posted": 1775725802,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056585",
-        "locations": [
-            "Croydon, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "City of Austin",
         "id": "f9ca433c-dc93-467b-a6b0-429d53b1ec4f",
@@ -118579,7 +118464,7 @@
         "company_name": "Citadel Securities",
         "id": "d498b59e-e50f-4ab3-a746-669a040d136c",
         "title": "Quantitative Trader \u2013 University Graduate",
-        "active": false,
+        "active": true,
         "date_updated": 1783318501,
         "date_posted": 1783318263,
         "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/",
@@ -118601,7 +118486,7 @@
         "company_name": "Citadel Securities",
         "id": "6b49a320-d5f3-402e-a29a-de15758b90d4",
         "title": "Quantitative Trader \u2013 University Graduate",
-        "active": false,
+        "active": true,
         "date_updated": 1783318501,
         "date_posted": 1783318265,
         "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/",
@@ -118725,7 +118610,7 @@
         "company_name": "Citadel Securities",
         "id": "495929ef-4f6f-4cdb-9c26-6156e4966b6b",
         "title": "Graduate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783329416,
         "date_posted": 1783328994,
         "url": "https://www.citadelsecurities.com/careers/details/software-engineer-university-graduate-us/",
@@ -265092,7 +264977,7 @@
         "company_name": "Applied Materials",
         "id": "b054e743-1dbe-4b52-ad15-276a07782b39",
         "title": "Business Intelligence Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1789415902,
         "date_posted": 1789344000,
         "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Business-Intelligence-Analyst-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2626650",
@@ -278794,7 +278679,7 @@
         "company_name": "RTX",
         "id": "8593e14d-835b-423d-8b1c-eb67b2318a92",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1790376010,
         "date_posted": 1790294400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568",
@@ -286417,7 +286302,7 @@
         "company_name": "Garmin",
         "id": "7ad6a534-75c5-473e-8d00-eaff8e564860",
         "title": "Software Engineer 1 - Aviation Database",
-        "active": true,
+        "active": false,
         "date_updated": 1791107641,
         "date_posted": 1785579906,
         "url": "https://careers.garmin.com/jobs/17162?icims=1",
@@ -337406,7 +337291,7 @@
         "company_name": "Capgemini",
         "id": "9a142315-8459-43ef-a3a5-9025798c7a2d",
         "title": "Associate Application Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1793920717,
         "date_posted": 1793920527,
         "url": "https://careers.capgemini.com/job/Berwyn,-PA-C&CA-Campus-Associate-Application-Consultant-PA/1454933833/?ats=successfactors",
@@ -340637,7 +340522,7 @@
         "company_name": "Microsoft",
         "id": "f8dff735-83eb-4c12-bafc-e9568cf30001",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794267618,
         "date_posted": 1794267495,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
@@ -353670,7 +353555,7 @@
         "company_name": "L3Harris Technologies",
         "id": "3e9edcfe-72f3-4bd8-a8d7-7e6ec89ee04e",
         "title": "Associate, FPGA Firmware Electrical Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1795190434,
         "date_posted": 1795190328,
         "url": "https://jobs.l3harris.com/job/Fort-Wayne-Associate,-FPGA-Firmware-Electrical-Engineering-IN-46818/1452529600/?ats=successfactors",
@@ -353690,7 +353575,7 @@
         "company_name": "L3Harris Technologies",
         "id": "333cec62-e680-42cd-a429-54e92cbe28c8",
         "title": "Associate FPGA Firmware Electrical Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1795190441,
         "date_posted": 1795190328,
         "url": "https://jobs.l3harris.com/job/Fort-Wayne-Associate,-FPGA-Firmware-Electrical-Engineering-IN-46818/1452528900/?ats=successfactors",
@@ -353710,7 +353595,7 @@
         "company_name": "L3Harris Technologies",
         "id": "0e961056-83ab-48ac-b418-5d457f9c4031",
         "title": "Associate Embedded Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795190445,
         "date_posted": 1795190327,
         "url": "https://jobs.l3harris.com/job/Fort-Wayne-Associate,-Embedded-Software-Engineer-IN-46818/1452529800/?ats=successfactors",
@@ -354279,7 +354164,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -355349,7 +355234,7 @@
         "company_name": "Microsoft",
         "id": "d03ce5dc-6ab1-4714-be30-d442af8d7e1d",
         "title": "Silicon Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795244887,
         "date_posted": 1795244736,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075162",
@@ -355657,7 +355542,7 @@
         "company_name": "Welocalize",
         "id": "71a95f5f-3d72-4966-a93b-85a96d82d818",
         "title": "Robotics Teleoperator",
-        "active": false,
+        "active": true,
         "date_updated": 1795276121,
         "date_posted": 1794960000,
         "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008071",
@@ -361372,7 +361257,7 @@
         "company_name": "American Electric Power",
         "id": "b5881b7f-63b6-488f-8bb1-6cfae1654c3f",
         "title": "Distribution Modeling & Analysis Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795830302,
         "date_posted": 1795830166,
         "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Distribution-Modeling---Analysis-Engineer-Senior_R18947",
@@ -364663,7 +364548,7 @@
         "company_name": "Northrop Grumman",
         "id": "46da53f0-e7f5-42d0-b227-e9d64ddd36cb",
         "title": "Associate Embedded Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796166418,
         "date_posted": 1796166356,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623",
@@ -365614,7 +365499,7 @@
         "company_name": "Cotiviti",
         "id": "55c81698-7c96-4416-a407-d50dd5bc93fb",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796224861,
         "date_posted": 1796169600,
         "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
@@ -368834,7 +368719,7 @@
         "company_name": "H-E-B",
         "id": "7154abf7-9403-4b4f-b702-044e3be867da",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796426327,
         "date_posted": 1796364000,
         "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
@@ -369338,6 +369223,301 @@
             "Remote in Canada"
         ],
         "company_url": "https://simplify.jobs/c/Affirm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Snap",
+        "id": "2d87d735-d33b-4a2f-9a1c-24a9656869f9",
+        "title": "Embedded Software Engineer - Camera - Level 3",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796342400,
+        "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "5bfc3421-735c-42d1-9c2c-94e55f019107",
+        "title": "Researcher - AI for Science",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "54aef459-d701-4023-bc0e-76ae00aee635",
+        "title": "Researcher - Coding and Agents",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "University of Chicago",
+        "id": "e24698e8-7510-4734-b159-bad8f9881e63",
+        "title": "Staff Engineer",
+        "active": true,
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Staff-Engineer_JR35851",
+        "locations": [
+            "Chicago, IL",
+            "Lemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Chicago",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Advanced Energy",
+        "id": "f5c88e4d-245a-4488-9dcf-a3578176e49c",
+        "title": "Test Engineer 1",
+        "active": true,
+        "date_updated": 1796438727,
+        "date_posted": 1796438613,
+        "url": "https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Advanced-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Invesco",
+        "id": "6928373d-a803-4768-8002-eccfe408b430",
+        "title": "Early Career Analyst - Real Estate - Data Science",
+        "active": true,
+        "date_updated": 1796438006,
+        "date_posted": 1796342400,
+        "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Invesco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Invesco",
+        "id": "8b26914b-b550-4115-ab08-b1eb46a84c0e",
+        "title": "Early Career Analyst - Real Estate - Data Science",
+        "active": true,
+        "date_updated": 1796437863,
+        "date_posted": 1796342400,
+        "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Invesco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dallas Behavioral Healthcare Hospital",
+        "id": "ea02a8f4-bc75-4d64-b26d-eb36800bfa2d",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796456342,
+        "date_posted": 1787848689,
+        "url": "https://apply.workable.com/dbhh/j/BD9C6B5A6A/apply",
+        "locations": [
+            "Texas"
+        ],
+        "company_url": "https://simplify.jobs/c/Dallas-Behavioral-Healthcare-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "1a04f47b-5a75-4605-b380-2b6bd83744b5",
+        "title": "Researcher - Multimodal",
+        "active": true,
+        "date_updated": 1796457973,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ID Plans",
+        "id": "76125d72-02fe-4d66-bc00-fdfb2bafa969",
+        "title": "Field Data Specialist",
+        "active": true,
+        "date_updated": 1796463034,
+        "date_posted": 1794985389,
+        "url": "https://idplans1.bamboohr.com/careers/324/",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ID-Plans",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intercontinental Exchange",
+        "id": "4293f361-bd71-40ec-bd4e-f75260d0ee54",
+        "title": "Analyst \u2013 Market Data",
+        "active": true,
+        "date_updated": 1796463917,
+        "date_posted": 1794348840,
+        "url": "https://ice.jibeapply.com/jobs/13944?icims=1&lang=en-us",
+        "locations": [
+            "Bedford, MA",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/ICEMarkets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Spade",
+        "id": "87edc6d3-fb9e-4a43-a841-07c12a18b721",
+        "title": "Data QA Specialist",
+        "active": true,
+        "date_updated": 1796466063,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Spade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intercontinental Exchange",
+        "id": "820a36bc-a4b9-4755-9d3b-32bf83d00c95",
+        "title": "Analyst \u2013 Market Data",
+        "active": true,
+        "date_updated": 1796465527,
+        "date_posted": 1794268800,
+        "url": "https://careers-ice.icims.com/jobs/13944/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/ICEMarkets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "d3b1b57b-fec7-4885-88e4-b966925bde6e",
+        "title": "C/C++ GUI Developer",
+        "active": true,
+        "date_updated": 1796469349,
+        "date_posted": 1796428800,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "892c38fe-a6cc-4f92-b1cb-c81c56239481",
+        "title": "AI DevOps Analyst",
+        "active": true,
+        "date_updated": 1796473452,
+        "date_posted": 1787875200,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-DevOps-Analyst_R0248174",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
