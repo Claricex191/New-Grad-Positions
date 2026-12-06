@@ -2,195 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "RTX",
-        "id": "25ac2b37-a149-4b03-b823-b3655e741ece",
-        "title": "Raytheon Full Time",
-        "active": false,
-        "date_updated": 1775802886,
-        "date_posted": 1775801197,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/XMLNAME-2026-Raytheon-Full-Time---Software-Effectors-Engineer-I---Tucson--AZ--Onsite-_01835713-1",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Uplifter",
-        "id": "6b56e690-dbcc-487f-8e75-d04ccec4fb1f",
-        "title": "Product Specialist",
-        "active": false,
-        "date_updated": 1775803035,
-        "date_posted": 1775802223,
-        "url": "https://job-boards.greenhouse.io/uplifter/jobs/4215254009",
-        "locations": [
-            "Toronto, ON, Canada",
-            "Mississauga, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Uplifter",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Amentum",
-        "id": "a501f5de-b3ef-422a-a5c2-95bb932c0b73",
-        "title": "Instrumentation Operator Repairer - Communications - Data",
-        "active": false,
-        "date_updated": 1775814133,
-        "date_posted": 1775813898,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-FL-Canaveral/Instrumentation-Operator-Repairer---Communications--Data-_R0152710",
-        "locations": [
-            "Cape Canaveral, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Red Bull Advanced Technologies",
-        "id": "5829fc3b-9967-4196-b587-672384d0e35f",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775812386,
-        "url": "https://redbulltechnology.wd3.myworkdayjobs.com/RB_Racing/job/Milton-Keynes/Software-Engineer_R0007410",
-        "locations": [
-            "Milton Keynes, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Red-Bull-Advanced-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics UK",
-        "id": "b37868be-64a9-494d-ab2b-bd0ec39f94ae",
-        "title": "Intermediate Systems Engineer - Applications Team",
-        "active": false,
-        "date_updated": 1775814133,
-        "date_posted": 1775811672,
-        "url": "https://jobs.smartrecruiters.com/GDMSI/744000112944285",
-        "locations": [
-            "Calgary, AB, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-UK",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "7212c56f-9106-46b6-b1f0-499a65f72fdf",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811894,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056727",
-        "locations": [
-            "Guildford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "40096f7d-a02f-4e19-beef-47a7aed6efa2",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811895,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056725",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b68f44fd-c334-4480-9683-b78a9380296f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811895,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056724",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Caterpillar Inc.",
-        "id": "193ed030-b390-4b6f-9723-38179349083c",
-        "title": "Product Quality Technician",
-        "active": false,
-        "date_updated": 1775814983,
-        "date_posted": 1775812379,
-        "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Stockton-United-Kingdom/Quality-Technician_R0000360572",
-        "locations": [
-            "Durham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "85feaae4-4f84-4228-b026-4a9f95cefc8c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811894,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056723",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "L3Harris Technologies",
         "id": "87ec1fd4-2c88-4310-a038-06095c2fa7e6",
         "title": "Engineering Technician A",
@@ -344605,7 +344416,7 @@
         "company_name": "Empowerly",
         "id": "48575bc5-b3c7-42b6-b136-7df9d7bd0791",
         "title": "Full Stack Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794555630,
         "date_posted": 1794555523,
         "url": "https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b",
@@ -353549,7 +353360,7 @@
         "company_name": "Welocalize",
         "id": "71a95f5f-3d72-4966-a93b-85a96d82d818",
         "title": "Robotics Teleoperator",
-        "active": true,
+        "active": false,
         "date_updated": 1795276121,
         "date_posted": 1794960000,
         "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008071",
@@ -354888,7 +354699,7 @@
         "company_name": "Microsoft",
         "id": "0b03f09e-f8ed-4344-8984-f9e750cc2440",
         "title": "Software Engineer-Securing AI",
-        "active": true,
+        "active": false,
         "date_updated": 1795488879,
         "date_posted": 1795488684,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
@@ -367528,5 +367339,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TE Connectivity",
+        "id": "b8393c34-e7fc-4c3f-a0f0-6f56ffb220ba",
+        "title": "R&D/Product DVL Engineer 1 New Grad",
+        "active": true,
+        "date_updated": 1796553051,
+        "date_posted": 1796167356,
+        "url": "https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors",
+        "locations": [
+            "Carpinteria, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TE-Connectivity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
