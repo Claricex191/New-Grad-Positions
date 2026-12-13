@@ -1,642 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "d7f1b24a-b651-4239-81a5-05805190a745",
-        "title": "Research Scientist - Multiple Teams",
-        "active": true,
-        "date_updated": 1776406321,
-        "date_posted": 1776406269,
-        "url": "https://lifeattiktok.com/search/7629243930022267189",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "1f0fc6ac-8134-4e5a-b46a-22d37fc9c2c7",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776406141,
-        "date_posted": 1776406005,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057490",
-        "locations": [
-            "Northwich, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Walmart",
-        "id": "e028b212-8e1e-43bf-be96-209e821586d5",
-        "title": "Senior Software Engineer",
-        "active": false,
-        "date_updated": 1776406398,
-        "date_posted": 1776406170,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Senior--Software-Engineer_R-2470306-1",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "cd59c8ab-bb78-4dc8-bd88-7203bb950533",
-        "title": "Research Scientist - LLM Applications on Search/Ads/Recommendation",
-        "active": true,
-        "date_updated": 1776406321,
-        "date_posted": 1776406269,
-        "url": "https://lifeattiktok.com/search/7629235064786127109",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "ac4a0664-7251-4c89-828b-5bf31a2ce87d",
-        "title": "Research Scientist - E-commerce Recommendation - LLM Applications",
-        "active": true,
-        "date_updated": 1776406321,
-        "date_posted": 1776406270,
-        "url": "https://lifeattiktok.com/search/7629184028664563973",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Centene",
-        "id": "942c2e5f-98c2-4818-a2a3-44d04e6f3dff",
-        "title": "Business Solutions Developer 1",
-        "active": false,
-        "date_updated": 1776406218,
-        "date_posted": 1776405883,
-        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-OK/Business-Solutions-Developer-I_1635645",
-        "locations": [
-            "New Mexico",
-            "Kansas",
-            "Pennsylvania",
-            "Iowa",
-            "Texas",
-            "Florida",
-            "South Carolina",
-            "Georgia",
-            "Tennessee",
-            "Minnesota",
-            "Utah",
-            "Kentucky",
-            "Wisconsin",
-            "North Carolina",
-            "Oklahoma",
-            "Missouri",
-            "Ohio",
-            "Michigan",
-            "Illinois",
-            "Idaho"
-        ],
-        "company_url": "https://simplify.jobs/c/Centene",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Walmart",
-        "id": "2feafcbe-123f-413d-a226-883c086771df",
-        "title": "Principal Data Analyst",
-        "active": false,
-        "date_updated": 1776406321,
-        "date_posted": 1776406152,
-        "url": "https://walmart.wd5.myworkdayjobs.com/Non-WorkdayInternal/job/Bentonville-AR/Principal-Data-Analyst_R-2470531",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Newmont",
-        "id": "2294f906-0323-4950-b94b-424f1fb739d9",
-        "title": "Analyst \u2013 Data Engineering",
-        "active": false,
-        "date_updated": 1776406681,
-        "date_posted": 1776406153,
-        "url": "https://jobs.newmont.com/us/en/job/41695",
-        "locations": [
-            "Belmont, Australia",
-            "Denver, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/90e0373e-e60e-4722-bb8f-06f1471a1c38",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "2f5e3043-4e80-4c4f-88db-94701307ff67",
-        "title": "Research Scientist - Generative AI - Tiktok Search",
-        "active": true,
-        "date_updated": 1776406321,
-        "date_posted": 1776406270,
-        "url": "https://lifeattiktok.com/search/7628321017978767621",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Walmart",
-        "id": "14c4fb8b-32c7-4a4a-b270-56e5f1e9ecbe",
-        "title": "Senior Software Engineer",
-        "active": false,
-        "date_updated": 1776406321,
-        "date_posted": 1776406172,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Senior-Software-Engineer_R-2470266",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Walmart",
-        "id": "00c56ac0-8938-4546-9cac-601a2c84985f",
-        "title": "Senior Software Engineer",
-        "active": false,
-        "date_updated": 1776406321,
-        "date_posted": 1776406171,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Senior-Software-Engineer_R-2470278-1",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e2319c7a-2908-4bc0-802c-ff5542f47517",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057121",
-        "locations": [
-            "Stockbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "2bb3a5fd-17fb-4fba-87fc-665dc53d1c4a",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057496",
-        "locations": [
-            "Ashford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Elanco",
-        "id": "aee4bfd5-a584-484b-9da5-83c31b725215",
-        "title": "IT Analyst - Associate Product Manager - Supply Optimization",
-        "active": false,
-        "date_updated": 1776417843,
-        "date_posted": 1776417561,
-        "url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/UK---Speke/Analyst-IT--Assoc-Product-Manager--Supply-Optimization_R0025520",
-        "locations": [
-            "Liverpool, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Elanco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d64e4f6e-f14b-41cc-9d20-bd23ac09d349",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057498",
-        "locations": [
-            "Ashford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "03380b23-d45f-4335-bfbb-e4c049d9443c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057122",
-        "locations": [
-            "Stockbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "4f19874d-92ed-45de-911c-aefbe0230af8",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416663,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057503",
-        "locations": [
-            "Trowbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "1313ac06-fef6-4d0b-8f42-5895f266f6ae",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434812,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057575",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "99577153-36f1-427f-92c3-0ed87cc67b0a",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434811,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057555",
-        "locations": [
-            "Watford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "3a860088-60de-4f2b-a640-6dfe2d941e32",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434810,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056976",
-        "locations": [
-            "Liverpool, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "288060a1-e128-4390-aa6d-1971263a7703",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434808,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057079",
-        "locations": [
-            "Southampton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "ee72dc79-5eea-40e4-9b35-ad57b3e638d5",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434809,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057516",
-        "locations": [
-            "Blackpool, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "64c5089d-4a67-4ca7-b34b-8f1e530aec36",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434810,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057547",
-        "locations": [
-            "Durham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "163b7ab7-1ccb-4e67-a201-8afacf61365b",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434808,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057120",
-        "locations": [
-            "Stockbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Vizient ",
-        "id": "7dad5411-1890-4431-a159-39f98a58b66d",
-        "title": "Associate Software Engineer",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434892,
-        "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Associate-Software-Engineer_33257R",
-        "locations": [
-            "Irving, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/85ed65fb-d411-473a-a950-b4d5c8ad7bdf",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "BlueCross BlueShield of South Carolina",
-        "id": "771a7006-84b0-48d2-ae17-4e0f9c721e4f",
-        "title": "Statistical Programming Analyst 1",
-        "active": false,
-        "date_updated": 1776435214,
-        "date_posted": 1776434725,
-        "url": "https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/Statistical-Programming-Analyst-I_R1050173",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/BlueCross-BlueShield-Of-South-Carolina",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "1a75cf69-40b0-46b9-8984-77f62f6ecb8f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434816,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057542",
-        "locations": [
-            "Sheffield, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "5a59dd43-6d2a-47ae-acba-ceae22f90b0e",
-        "title": "Software Engineer / Principal Software Engineer - Java",
-        "active": false,
-        "date_updated": 1776435662,
-        "date_posted": 1776434871,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Software-Engineer---Principal-Software-Engineer---Java_R10229694",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "0ca88cba-2559-4154-bb26-d20bc94cd727",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776434941,
-        "date_posted": 1776434814,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057554",
-        "locations": [
-            "Durham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Invisible Technologies AI",
-        "id": "f41313d7-16e4-41e5-8b36-b0df0ef188c9",
-        "title": "English - Language Specialist - Freelance AI Trainer Project",
-        "active": true,
-        "date_updated": 1776435973,
-        "date_posted": 1776435097,
-        "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4844613101",
-        "locations": [
-            "Remote in Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Invisible-TechnologiesAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Torc Robotics",
-        "id": "8c9584ec-6c38-4f16-8bdb-4e21d543620c",
-        "title": "ML Engineer - Acceleration Team",
-        "active": false,
-        "date_updated": 1776435841,
-        "date_posted": 1776435721,
-        "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8492425002",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/Torc-Robotics",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Invisible Technologies AI",
-        "id": "1ee8adea-d706-4a0b-b8e9-394f69c6d469",
-        "title": "French Language Specialist - Language Specialist - Freelance AI Trainer Project",
-        "active": true,
-        "date_updated": 1776436025,
-        "date_posted": 1776435097,
-        "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4844644101",
-        "locations": [
-            "Remote in Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Invisible-TechnologiesAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Ares Management",
         "id": "3a698c39-1239-49e2-a89e-cf80ffe02162",
@@ -41026,27 +40390,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "a25655df-6e19-4c64-8b24-e85f531e94db",
-        "title": "Graduate Machine Learning Scientist - Global E-commerce Content Recommendation",
-        "active": false,
-        "date_updated": 1776417190,
-        "date_posted": 1776416990,
-        "url": "https://lifeattiktok.com/search/7553175919394638087",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -164167,7 +163510,7 @@
         "company_name": "Geo Owl",
         "id": "476e726d-bfa3-4da0-bdb9-b2bd233304dc",
         "title": "Full Motion Video Analyst - Intelligence Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1785749648,
         "date_posted": 1784787201,
         "url": "https://geoowl.applytojob.com/apply/Hte2eg8GXu/EntryLevel-Full-Motion-Video-FMV-Intelligence-Analyst",
@@ -240414,26 +239757,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "1fc337ad-2c1c-42c4-8bf0-d05bbfee9998",
-        "title": "Applied Scientist - Business Integrity - Global Frontier Tech Recruitment Program",
-        "active": true,
-        "date_updated": 1788507361,
-        "date_posted": 1776406269,
-        "url": "https://lifeattiktok.com/search/7629209727155996981",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Intel",
         "id": "040e15ef-bc1f-4476-981f-c2b51ee1c0ea",
@@ -293094,7 +292417,7 @@
         "company_name": "Northrop Grumman",
         "id": "b5a395ae-42f1-46ba-a288-7d34298231bc",
         "title": "Associate Software Engineer - Pathways",
-        "active": true,
+        "active": false,
         "date_updated": 1792190280,
         "date_posted": 1792108800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
@@ -298819,7 +298142,7 @@
         "company_name": "TD Bank",
         "id": "b81f0d85-3704-4a61-ba56-733b528bd6ba",
         "title": "Technology New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1792679298,
         "date_posted": 1792627200,
         "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Graduate-Programme_R_1518242",
@@ -327705,7 +327028,7 @@
         "company_name": "Ande",
         "id": "1b06d46c-1d95-462b-a362-76624d029916",
         "title": "Software Engineer \u2013 Early Career - AI",
-        "active": false,
+        "active": true,
         "date_updated": 1794302292,
         "date_posted": 1794009600,
         "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
@@ -345382,7 +344705,7 @@
         "company_name": "Intetics",
         "id": "62efb85f-02c0-4ff5-b78b-81de93931067",
         "title": "Field Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1795792533,
         "date_posted": 1795792485,
         "url": "https://apply.workable.com/intetics-2/j/0F641629EC/apply",
@@ -357310,7 +356633,7 @@
         "company_name": "University of Wisconsin System",
         "id": "13ecf526-e71f-4d9e-bc84-596c7881a357",
         "title": "AI Automation Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796686202,
         "date_posted": 1796601600,
         "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257",
@@ -363296,7 +362619,7 @@
         "company_name": "Boeing",
         "id": "26ddf86f-5920-4ac5-bd66-96e5fc11194a",
         "title": "Entry-level Software Engineer\u2013Developers",
-        "active": true,
+        "active": false,
         "date_updated": 1797044249,
         "date_posted": 1796947200,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
@@ -363484,6 +362807,66 @@
         "date_updated": 1796976362,
         "date_posted": 1782956219,
         "url": "https://lifeattiktok.com/search/7629188203299735813",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "ac4a0664-7251-4c89-828b-5bf31a2ce87d",
+        "title": "Research Scientist - E-commerce Recommendation - LLM Applications - Global Frontier Tech Recruitment Program - 2027 Start - PhD",
+        "active": true,
+        "date_updated": 1796987528,
+        "date_posted": 1781503915,
+        "url": "https://lifeattiktok.com/search/7629184028664563973",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "d7f1b24a-b651-4239-81a5-05805190a745",
+        "title": "Research Scientist - E-commerce Recommendation - LLM Applications - Global Frontier Tech Recruitment Program - 2027 Start - PhD",
+        "active": true,
+        "date_updated": 1796976362,
+        "date_posted": 1781503957,
+        "url": "https://lifeattiktok.com/search/7629243930022267189",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "cd59c8ab-bb78-4dc8-bd88-7203bb950533",
+        "title": "Research Scientist - Multiple Teams",
+        "active": true,
+        "date_updated": 1796812928,
+        "date_posted": 1781503908,
+        "url": "https://lifeattiktok.com/search/7629235064786127109",
         "locations": [
             "San Jose, CA"
         ],
