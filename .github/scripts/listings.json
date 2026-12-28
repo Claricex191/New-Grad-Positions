@@ -2,68 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "NVIDIA",
-        "id": "ae5192ab-5b33-474f-b52a-660a64e80529",
-        "title": "GPU Power Architect New Grad",
-        "active": false,
-        "date_updated": 1777684501,
-        "date_posted": 1777684077,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-Power-Architect---New-College-Grad-2026_JR2017169",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "94f15a5c-8a74-4e99-b345-21e27c56015e",
-        "title": "Field Service Engineer",
-        "active": false,
-        "date_updated": 1777684141,
-        "date_posted": 1777683984,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/ManassasVA/Field-Service-Engineer_R2616781",
-        "locations": [
-            "Manassas, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Trimble",
-        "id": "5f444d76-30b9-4f3c-b59d-02b87278a169",
-        "title": "Embedded Software Engineer",
-        "active": false,
-        "date_updated": 1777684141,
-        "date_posted": 1777684062,
-        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Embedded-Software-Engineer_R55888",
-        "locations": [
-            "Westminster, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Trimble",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Sierra Space",
         "id": "6ab0d328-1937-4a42-ad73-0a1646a78506",
         "title": "Mechanical Technician 1",
@@ -361542,5 +361480,208 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CPI Electron Device Business",
+        "id": "6277fd71-04fc-4abc-b79d-e4fb18a234f1",
+        "title": "Electronic Tester",
+        "active": true,
+        "date_updated": 1798413841,
+        "date_posted": 1798413816,
+        "url": "https://myjobs.adp.com/cpiedb/cx/job-details?reqId=5001236322806",
+        "locations": [
+            "Beverly, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/CPI-Electron-Device-Business",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NIKSUN",
+        "id": "3035bb7a-a69e-4f16-b82f-d199f18e4d59",
+        "title": "Senior Engineer Product Platform Hardware",
+        "active": true,
+        "date_updated": 1798415668,
+        "date_posted": 1798415578,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/NIKSUN",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NIKSUN",
+        "id": "69111ce7-003b-471b-ac27-5daf3fcce344",
+        "title": "Junior Engineer - Products, Python",
+        "active": true,
+        "date_updated": 1798415676,
+        "date_posted": 1798415579,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/NIKSUN",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Toyota Automated Logistics",
+        "id": "64ac7dd6-2579-4c8b-a5dc-991753a57fca",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1798415314,
+        "date_posted": 1798415217,
+        "url": "https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500",
+        "locations": [
+            "Noblesville, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Automated-Logistics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Advantest",
+        "id": "feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
+        "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+        "active": true,
+        "date_updated": 1798414921,
+        "date_posted": 1798414818,
+        "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Advantest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Advantest",
+        "id": "39d03917-39fc-4ab6-925c-389c446b01ec",
+        "title": "Entry-Level Application Engineer - Semiconductor Test",
+        "active": true,
+        "date_updated": 1798414921,
+        "date_posted": 1798414817,
+        "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Advantest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Petmate",
+        "id": "559ad78d-1a15-4a24-a691-124b434752c0",
+        "title": "Associate Product Manager - Consumer Goods",
+        "active": true,
+        "date_updated": 1798416390,
+        "date_posted": 1798416228,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Petmate",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Tacony",
+        "id": "0b4e8ed3-329f-4900-a4f7-c43edf6ab08e",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798416020,
+        "date_posted": 1798415865,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94",
+        "locations": [
+            "Fenton, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Tacony",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Phoenix Group",
+        "id": "259f4e40-69b6-492e-a593-1ce66fab06c1",
+        "title": "Junior HR AI Solutions Engineer",
+        "active": true,
+        "date_updated": 1798424461,
+        "date_posted": 1798424456,
+        "url": "https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580",
+        "locations": [
+            "London, UK",
+            "Edinburgh, UK",
+            "Birmingham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Phoenix-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Oceaneering",
+        "id": "5cbdc8e2-653d-431c-9f38-6c7274bcb52c",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798426842,
+        "date_posted": 1798426684,
+        "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Oceaneering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
