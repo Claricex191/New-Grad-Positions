@@ -2,275 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Ropes & Gray",
-        "id": "764b3684-4152-4460-a93b-5438b8e83d75",
-        "title": "Conflicts Systems and Data Analyst",
-        "active": false,
-        "date_updated": 1778029561,
-        "date_posted": 1778029455,
-        "url": "https://careers-ropesgray.icims.com/jobs/9132/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Ropes-And-Gray",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tubi",
-        "id": "d77d8919-5d13-4d52-b1ad-7fce0a2535dc",
-        "title": "AI Solutions Campaign Coordinator",
-        "active": false,
-        "date_updated": 1778029921,
-        "date_posted": 1778029813,
-        "url": "https://job-boards.greenhouse.io/tubitv/jobs/7875704",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tubi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA Corporation",
-        "id": "ce79eb54-791e-420f-ae5c-f5a5c6243d0d",
-        "title": "System Design Engineer",
-        "active": false,
-        "date_updated": 1778029561,
-        "date_posted": 1778029555,
-        "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/System-Design-Engineer--E-_2636602-1",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Micron Technology",
-        "id": "cac834af-10dd-4206-ad1c-d46be647b983",
-        "title": "Design Validation Product Engineer - DEG Technology",
-        "active": false,
-        "date_updated": 1778029561,
-        "date_posted": 1778029519,
-        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Design-Validation-Product-Engineer--DEG-Technology_JR100261",
-        "locations": [
-            "Boise, ID"
-        ],
-        "company_url": "https://simplify.jobs/c/Micron-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Microsoft",
-        "id": "66a3db04-2eb0-432b-bd6c-63a90f97c37e",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1778030110,
-        "date_posted": 1778029655,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393556862452",
-        "locations": [
-            "Redmond, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Microsoft",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tubi",
-        "id": "62f943ff-d0da-4e7d-988b-5cda972538cd",
-        "title": "Creative AI Coordinator",
-        "active": false,
-        "date_updated": 1778029921,
-        "date_posted": 1778029813,
-        "url": "https://job-boards.greenhouse.io/tubitv/jobs/7875690",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tubi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "36b5e8d3-874f-4963-925c-d218fb31fbb8",
-        "title": "Integration System Engineer",
-        "active": false,
-        "date_updated": 1778029741,
-        "date_posted": 1778029706,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Everett-WA/Integration-System-Engineer--Associate-or-Experienced-Level-_JR2026498853",
-        "locations": [
-            "Everett, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "SpaceX",
-        "id": "d3a2d6b4-b92c-41cd-8608-e1d2d5e108ff",
-        "title": "Embedded Software Engineer - OS/Platform - Starshield",
-        "active": false,
-        "date_updated": 1778029741,
-        "date_posted": 1778029571,
-        "url": "https://boards.greenhouse.io/spacex/jobs/8530798002",
-        "locations": [
-            "West Athens, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/SpaceX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "ISYS Technologies",
-        "id": "30f53880-73b4-4e1c-9b60-4ec99f07caa6",
-        "title": "Software Engineer Associate",
-        "active": false,
-        "date_updated": 1778029561,
-        "date_posted": 1778029560,
-        "url": "https://careers-i2xisys.icims.com/jobs/14954/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Omaha, NE"
-        ],
-        "company_url": "https://simplify.jobs/c/ISYS-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "15373121-dd33-48dd-b5d2-2a961a33e211",
-        "title": "Integration System Engineer",
-        "active": false,
-        "date_updated": 1778029741,
-        "date_posted": 1778029715,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Everett-WA/Integration-System-Engineer--Associate-or-Experienced-Level-_JR2026498853-1",
-        "locations": [
-            "Everett, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Airbnb",
-        "id": "af04a379-c566-492a-a293-b0e1c8d272d0",
-        "title": "Software Engineer - Infrastructure",
-        "active": false,
-        "date_updated": 1778029921,
-        "date_posted": 1778029915,
-        "url": "https://careers.airbnb.com/positions/7822704?gh_jid=7822704",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Airbnb",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Salesforce",
-        "id": "f72e4f9c-46ba-4a77-aa67-a10faac92de9",
-        "title": "AI Builder - Emerging Talent",
-        "active": false,
-        "date_updated": 1778047795,
-        "date_posted": 1778047509,
-        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR341276-1",
-        "locations": [
-            "Seattle, WA",
-            "SF",
-            "Chicago, IL",
-            "NYC",
-            "Bellevue, WA",
-            "Atlanta, GA",
-            "Burlington, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Salesforce",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Salesforce",
-        "id": "1a2e58cc-f4e5-478e-a272-afd67fbeedd1",
-        "title": "AI Builder - Emerging Talent",
-        "active": false,
-        "date_updated": 1778047794,
-        "date_posted": 1778047484,
-        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR341276",
-        "locations": [
-            "Seattle, WA",
-            "SF",
-            "Chicago, IL",
-            "NYC",
-            "Bellevue, WA",
-            "Atlanta, GA",
-            "Burlington, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Salesforce",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Uline",
         "id": "96ab7b4f-0521-42f4-9131-1f640c06d82a",
         "title": "Data Analyst",
@@ -290,27 +21,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Amazon",
-        "id": "984e6460-82ce-4615-9ded-bfefb4dd9057",
-        "title": "AI Data Associate - Artificial General Intelligence Data Services",
-        "active": false,
-        "date_updated": 1778058493,
-        "date_posted": 1778058082,
-        "url": "https://amazon.jobs/en/jobs/10406474/ai-data-associate-with-dutch-artificial-general-intelligence-data-services",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Amazon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -110253,7 +109963,7 @@
         "company_name": "L3Harris Technologies",
         "id": "b22c5f54-5cdc-437a-8dbc-1fcd052c0318",
         "title": "Software Engineering Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1784672500,
         "date_posted": 1784613879,
         "url": "https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors",
@@ -115202,7 +114912,7 @@
         "company_name": "GABLETEK",
         "id": "ba9ad1ed-d788-4244-adea-7bc7bc4b8022",
         "title": "Librarian 3DEXPERIENCE PLM Platform - Automotive",
-        "active": true,
+        "active": false,
         "date_updated": 1784790158,
         "date_posted": 1784787436,
         "url": "https://gabletek.applytojob.com/apply/VG6dFF94IX/Librarian-3DEXPERIENCE-PLM-Platform-Automotive",
@@ -136879,7 +136589,7 @@
         "company_name": "GABLETEK",
         "id": "93572b64-6a28-439a-89d6-02456d96879f",
         "title": "PLM Analyst / Spare Parts Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1785737701,
         "date_posted": 1785737560,
         "url": "https://gabletek.applytojob.com/apply/DkUkUZXQUS/PLM-Analyst-Spare-Parts-Coordinator",
@@ -183220,7 +182930,7 @@
         "company_name": "Amazon",
         "id": "9ecb4578-6a8a-4f73-ac53-0651cbbd7167",
         "title": "Software Development Engineer - Amazon Leo",
-        "active": true,
+        "active": false,
         "date_updated": 1787617884,
         "date_posted": 1787617806,
         "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
@@ -235660,7 +235370,7 @@
         "company_name": "Metropolitan Transportation Authority",
         "id": "9acba8d8-3dce-45fe-a726-2d15a0e0e9f6",
         "title": "Staff Analyst Trainee 1/2 - Operations Planning - Operations Improvement and Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1790117597,
         "date_posted": 1790115865,
         "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oIAPAfwr?nl=1&nl=1&fr=false",
@@ -306021,7 +305731,7 @@
         "company_name": "Lattice Semiconductor",
         "id": "4185123b-43de-4405-8488-2396d8a65cb1",
         "title": "Junior BMC Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794498122,
         "date_posted": 1789516800,
         "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808",
@@ -311859,7 +311569,7 @@
         "company_name": "L3Harris Technologies",
         "id": "1321e6b9-2b52-48a9-adb5-a52294d8f498",
         "title": "Associate, Integration and Test Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1795017075,
         "date_posted": 1795016904,
         "url": "https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1446383600/?ats=successfactors",
@@ -313322,7 +313032,7 @@
         "company_name": "Rise Internet",
         "id": "2826d282-8f4d-4136-ac55-8b63c5942327",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795158743,
         "date_posted": 1795158577,
         "url": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1",
@@ -316515,7 +316225,7 @@
         "company_name": "Lattice Semiconductor",
         "id": "0806705f-44b1-4c91-a264-9d64f360e6b8",
         "title": "Junior BMC Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795417921,
         "date_posted": 1795132800,
         "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309",
@@ -318300,7 +318010,7 @@
         "company_name": "Capgemini",
         "id": "825e16cd-c856-48c5-946d-2e0dd477ab63",
         "title": "AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1795620251,
         "date_posted": 1795620098,
         "url": "https://careers.capgemini.com/job/London-AI-Associate/1460719933/?ats=successfactors",
@@ -322714,7 +322424,7 @@
         "company_name": "Fiserv",
         "id": "189c9730-b01a-4cbf-86ce-7ddc5aee5fea",
         "title": "Software Development Engineering - Professional II",
-        "active": true,
+        "active": false,
         "date_updated": 1796054417,
         "date_posted": 1795996800,
         "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128",
@@ -330199,7 +329909,7 @@
         "company_name": "L3Harris Technologies",
         "id": "c6a64e0a-0d1c-4810-994c-906df8dedef5",
         "title": "Associate Integration & Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796658715,
         "date_posted": 1796658665,
         "url": "https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors",
@@ -331790,7 +331500,7 @@
         "company_name": "L3Harris Technologies",
         "id": "eb0c7b54-bd80-4bc8-b35a-23a48d1834dc",
         "title": "Senior Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796742663,
         "date_posted": 1796742245,
         "url": "https://jobs.l3harris.com/job/Cape-Canaveral-AF-Station-Senior-Associate,-Software-Engineer-FL-32920/1456717700/?ats=successfactors",
@@ -335905,7 +335615,7 @@
         "company_name": "BNSF Railway",
         "id": "0ec07291-13ab-4c54-9e72-6cd5860c6f55",
         "title": "Product \u2013 Platform & Enterprise Full Stack Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796976226,
         "date_posted": 1796976153,
         "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors",
@@ -347031,7 +346741,7 @@
         "company_name": "Yunex Traffic",
         "id": "585dacf2-b1f5-4a50-be35-f9d62be4aa79",
         "title": "Graduate Production Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797897611,
         "date_posted": 1797897446,
         "url": "https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors",
@@ -351381,7 +351091,7 @@
         "company_name": "Lockheed Martin",
         "id": "b7a61548-f060-43ea-9a4c-8a239c11d33b",
         "title": "Software Engineer Associate - RMS Core",
-        "active": true,
+        "active": false,
         "date_updated": 1798228639,
         "date_posted": 1798228489,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478597866",
@@ -351482,7 +351192,7 @@
         "company_name": "Lockheed Martin",
         "id": "c25be901-0050-4a54-832c-fc93bc9eaa2d",
         "title": "Data Analyst Early Career - GRS/Core-LMLS Aero Segment",
-        "active": true,
+        "active": false,
         "date_updated": 1798228653,
         "date_posted": 1798228523,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012796",
@@ -351502,7 +351212,7 @@
         "company_name": "Lockheed Martin",
         "id": "b2c976b2-7753-4159-94f9-00cc6b62d289",
         "title": "Data Scientist Asc \u2013 Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1798228622,
         "date_posted": 1798228523,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513",
@@ -351522,7 +351232,7 @@
         "company_name": "Lockheed Martin",
         "id": "98731328-40bc-46f2-9223-b5a3f90d84f0",
         "title": "Data Analyst Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1798228653,
         "date_posted": 1798228524,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012766",
@@ -351662,7 +351372,7 @@
         "company_name": "Lockheed Martin",
         "id": "924c69b1-4cf1-44aa-a2d1-f58ebe0b6e90",
         "title": "Software Engineer \u2013 Early Career - Space",
-        "active": true,
+        "active": false,
         "date_updated": 1798228622,
         "date_posted": 1798228523,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
@@ -353123,7 +352833,7 @@
         "company_name": "Fitch Group",
         "id": "07050c37-2c59-4d86-acff-ad3e4618bfe5",
         "title": "Analytics Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798282453,
         "date_posted": 1798282411,
         "url": "https://careers.fitch.group/job/London-Analytics-Engineer/1387439533/?ats=successfactors",
@@ -362593,7 +362303,7 @@
         "company_name": "Manulife Financial",
         "id": "95b54e99-9c11-4927-b65f-6b45e61e43c2",
         "title": "Associate Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1798733701,
         "date_posted": 1798675200,
         "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
@@ -362845,5 +362555,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "0e85fffa-a0d7-4f9f-a5bd-1414b09814be",
+        "title": "Enterprise AI Engineer",
+        "active": true,
+        "date_updated": 1798765427,
+        "date_posted": 1798765415,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/528856",
+        "locations": [
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
